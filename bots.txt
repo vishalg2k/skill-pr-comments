@@ -1,0 +1,4 @@
+# Automated-reviewer logins. One per line. Lines starting with # are ignored.
+# Threads opened by these accounts may be auto-resolved after replying.
+# Every other login is treated as a HUMAN reviewer and is NEVER auto-resolved.
+vision-housing
